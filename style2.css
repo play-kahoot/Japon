@@ -1,0 +1,1071 @@
+/*==============================
+      VARIABLES
+==============================*/
+
+:root{
+
+    --rojo:#b74a43;
+    --verde:#70855b;
+    --verde-claro:#d7dbc7;
+    --beige:#f8f4ee;
+    --texto:#2b2b2b;
+    --gris:#666;
+    --blanco:#ffffff;
+
+    --sombra:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+/*==============================
+      RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--beige);
+    color:var(--texto);
+
+}
+
+/*==============================
+      CONTENEDOR
+==============================*/
+
+.contenedor{
+
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+
+}
+
+/*==============================
+      HEADER
+==============================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    background:rgba(255,255,255,.93);
+
+    backdrop-filter:blur(10px);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 70px;
+
+    z-index:1000;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+/*==========================
+        LOGO
+===========================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+}
+
+.logo h1{
+
+    font-size:34px;
+
+    color:#16402c;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+.logo p{
+
+    font-size:11px;
+
+    color:#666;
+
+    line-height:18px;
+
+}
+
+/*==========================
+        MENU
+===========================*/
+
+nav{
+
+    display:flex;
+    gap:35px;
+
+}
+
+nav a{
+
+    font-size:15px;
+    font-weight:500;
+    color: #2b2b2b;
+    transition:.3s;
+    text-decoration: none;
+    position:relative;
+
+}
+
+nav a:hover{
+
+    color:#b33b2e;
+
+}
+
+nav .activo{
+
+    color:#b33b2e;
+
+}
+
+nav .activo::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+    height:2px;
+
+    background:#b33b2e;
+
+    bottom:-8px;
+    left:0;
+
+}
+
+/*==========================
+    MENU DERECHO
+===========================*/
+
+.menu-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.menu-right button{
+
+    border:none;
+
+    background:#a63d31;
+
+    color:white;
+
+    padding:12px 28px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.menu-right a{
+
+    font-size:15px;
+    font-weight:500;
+    color: #ffffff;
+    transition:.3s;
+    text-decoration: none;
+
+    position:relative;
+
+}
+
+.menu-right button:hover{
+
+    background:#8b3026;
+
+    transform:translateY(-2px);
+
+}
+
+.idioma{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-size:15px;
+
+    color:#333;
+
+    cursor:pointer;
+
+}
+
+/*==============================
+      HERO
+==============================*/
+
+.hero{
+
+    margin-top:95px;
+
+    height:200px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(rgba(255,255,255,.25),
+    rgba(255,255,255,.25)),
+
+    url("Img/bannerdestinos.PNG");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+/*==============================
+      FLORES
+==============================*/
+
+.flor{
+
+    position:absolute;
+
+    pointer-events:none;
+
+}
+
+.flor1{
+
+    width:180px;
+
+    right:0;
+
+    top:0;
+
+}
+
+.flor2{
+
+    width:120px;
+
+    left:20px;
+
+    bottom:20px;
+
+    opacity:.7;
+
+}
+
+/*==============================
+      TITULO
+==============================*/
+
+.titulo{
+
+    text-align:center;
+
+    margin-top:40px;
+
+}
+
+.titulo img{
+
+    width:28px;
+
+    margin-bottom:10px;
+
+}
+
+.titulo h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:60px;
+
+    letter-spacing:2px;
+
+    color:#243325;
+
+}
+
+.titulo p{
+
+    margin-top:10px;
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+/*====================================
+            DESTINOS
+====================================*/
+
+.destinos{
+
+    width:90%;
+    max-width:1500px;
+
+    margin:60px auto;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:25px;
+
+}
+
+/*====================================
+            TARJETA
+====================================*/
+
+.card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 18px 45px rgba(0,0,0,.16);
+
+}
+
+/*====================================
+          IMAGEN
+====================================*/
+
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*====================================
+        ICONO CIRCULAR
+====================================*/
+
+.icono{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:230px;
+
+    width:72px;
+
+    height:72px;
+
+    border-radius:50%;
+
+    background:#73885f;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    border:6px solid #fff;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.icono.rojo{
+
+    background:#b74a43;
+
+}
+
+/*====================================
+          CONTENIDO
+====================================*/
+
+.contenido{
+
+    padding:55px 25px 25px;
+
+    text-align:center;
+
+}
+
+.contenido h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:34px;
+
+    color:#243325;
+
+    margin-bottom:5px;
+
+}
+
+.contenido span{
+
+    display:block;
+
+    color:#b74a43;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    margin-bottom:18px;
+
+}
+
+.contenido p{
+
+    color:#666;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+    min-height:95px;
+
+}
+
+/*====================================
+            BOTON
+====================================*/
+
+.contenido a{
+
+    margin-top:20px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    background:#d7dbc7;
+
+    color:#4f6145;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.contenido a:hover{
+
+    background:#70855b;
+
+    color:#fff;
+
+}
+
+.contenido a i{
+
+    transition:.3s;
+
+}
+
+.contenido a:hover i{
+
+    transform:translateX(5px);
+
+}
+
+/*====================================
+        EFECTO BRILLO
+====================================*/
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:100%;
+
+    background:rgba(255,255,255,.18);
+
+    transform:skewX(-30deg);
+
+    left:-240px;
+
+    top:0;
+
+    transition:.8s;
+
+}
+
+.card:hover::before{
+
+    left:140%;
+
+}
+
+/*====================================
+        SECCIÓN BENEFICIOS
+====================================*/
+
+.beneficios{
+
+    margin-top:100px;
+
+    background:#dce3cf;
+
+    padding:80px 60px;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Fondo decorativo */
+
+.beneficios::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:url("imagenes/patron.png") center center/cover;
+
+    opacity:.05;
+
+    pointer-events:none;
+
+}
+
+/*====================================
+        CONTENEDOR
+====================================*/
+
+/*====================================
+        BENEFICIOS
+====================================*/
+
+/*====================================
+        BENEFICIOS
+====================================*/
+
+.beneficios{
+
+    width:100%;
+    height:180px;
+
+    background:url("Img/footerdestinos.PNG") center bottom no-repeat;
+    background-size:cover;
+
+    display:flex;
+    align-items:center;
+
+    padding-left:60px;
+
+}
+
+.beneficios-contenido{
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+}
+
+.circulo{
+
+    width:78px;
+    height:78px;
+
+    border-radius:50%;
+
+    background:#6e8459;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+
+}
+
+.circulo img{
+
+    width:42px;
+    height:42px;
+    object-fit:contain;
+
+}
+
+.texto h3{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    color:#243325;
+
+}
+
+.texto p{
+
+    color:#444;
+    font-size:16px;
+    line-height:1.5;
+
+}
+
+
+/*====================================
+            TEXTO
+====================================*/
+
+.beneficio p{
+
+    margin-top:25px;
+
+    color:#45503e;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+/*====================================
+            FOOTER
+====================================*/
+
+footer{
+
+    position:relative;
+
+    background:#efe8dc;
+
+    overflow:hidden;
+
+    margin-top:0;
+
+}
+
+/* Imagen del paisaje */
+
+footer img{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+/*====================================
+        ANIMACIONES
+====================================*/
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.titulo{
+
+    animation:aparecer .8s ease;
+
+}
+
+.card{
+
+    animation:aparecer 1s ease;
+
+}
+
+.beneficio{
+
+    animation:aparecer 1s ease;
+
+}
+
+/*====================================
+      SCROLLBAR
+====================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f3efe8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#70855b;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#b74a43;
+
+}
+
+/*====================================
+        SELECCIÓN
+====================================*/
+
+::selection{
+
+    background:#b74a43;
+    color:#fff;
+
+}
+
+/*====================================
+      HOVER MENU
+====================================*/
+
+nav a::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-12px;
+
+    width:0;
+
+    height:2px;
+
+    background:#b74a43;
+
+    transition:.3s;
+
+}
+
+nav a:hover::before{
+
+    width:100%;
+
+}
+
+/*====================================
+      IMÁGENES
+====================================*/
+
+img{
+
+    user-select:none;
+
+    -webkit-user-drag:none;
+
+}
+
+/*====================================
+      RESPONSIVE
+====================================*/
+
+@media(max-width:1400px){
+
+.cards{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+@media(max-width:1000px){
+
+header .contenedor{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px 0;
+
+}
+
+nav{
+
+    margin:20px 0;
+
+}
+
+nav ul{
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    margin-top:160px;
+
+}
+
+.cards{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.beneficios{
+
+    flex-wrap:wrap;
+
+}
+
+.beneficio{
+
+    width:45%;
+
+}
+
+.beneficio::after{
+
+    display:none;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    height:180px;
+
+}
+
+.logo img{
+
+    width:170px;
+
+}
+
+.titulo h1{
+
+    font-size:40px;
+
+}
+
+.titulo p{
+
+    font-size:16px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.card img{
+
+    height:240px;
+
+}
+
+.beneficios{
+
+    padding:50px 30px;
+
+}
+
+.beneficio{
+
+    width:100%;
+
+}
+
+.beneficio i{
+
+    width:70px;
+
+    height:70px;
+
+    font-size:28px;
+
+}
+
+.beneficio p{
+
+    font-size:14px;
+
+}
+
+footer img{
+
+    min-height:180px;
+
+    object-fit:cover;
+
+}
+
+}
+
+@media(max-width:480px){
+
+nav ul{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.boton-header{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.hero{
+
+    height:150px;
+
+}
+
+.titulo h1{
+
+    font-size:32px;
+
+}
+
+.contenido h2{
+
+    font-size:28px;
+
+}
+
+}
